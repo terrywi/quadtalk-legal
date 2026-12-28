@@ -10,7 +10,7 @@
 <div class="page">
   <div class="nav"><a href="index.html">← QuadTalk</a><span class="langs"><a href="data-deletion.html">한국어</a> · <b>English</b> · <a href="data-deletion-ja.html">日本語</a> · <a href="data-deletion-zh.html">简体中文</a></span></div>
   <h1>QuadTalk Data Deletion Requests</h1>
-  <p class="meta">App: QuadTalk · Package: com.terrywi.quadtalk · Developer: TerryWi · Effective October 18, 2026</p>
+  <p class="meta">App: QuadTalk · Package / bundle ID: com.terrywi.quadtalk · Developer: TerryWi · Effective December 28, 2026 (first effective October 18, 2026)</p>
   <p class="note">This is a translation. The Korean original is the official version; if the two differ, the Korean original prevails.</p>
 
   <p>QuadTalk is a language-learning app for learning Korean, English, Japanese and Chinese together. Settings and learning records are, as a rule, stored only on your device, and the Provider runs no server of its own to keep your data. You can delete your data yourself, or request deletion, as described below.</p>
@@ -20,7 +20,7 @@
     <li><b>Delete all Drive backups</b> — Passport &gt; Account · Backup &gt; "Disconnect account and delete backups": all backup files in the app-only folder (appDataFolder) of your own Google Drive are deleted immediately through the Google Drive API, the Drive permission given to the app is revoked, and the account is disconnected.</li>
     <li><b>Delete one Drive backup</b> — Passport &gt; Account · Backup &gt; "Restore from Drive" &gt; Delete: only the backup you choose is deleted immediately.</li>
     <li><b>Sign out</b> — Passport &gt; Account · Backup &gt; "Sign out": the account connection stored on the device is deleted immediately. Drive backups remain, so you can reconnect and restore.</li>
-    <li><b>Uninstall the app</b>: all settings and learning records stored on the device are deleted with it.</li>
+    <li><b>Uninstall the app</b>: all settings and learning records stored on the device are deleted with it. On iPhone, sign out before uninstalling to erase the Google connection right away; otherwise it is erased when you reinstall the app and first open it.</li>
   </ul>
 
   <h2>2. Request deletion by email</h2>
@@ -33,7 +33,7 @@
       <td>Settings and learning records (languages, birth year, goal, reminder settings, progress, stars, test results, study calendar, review cards)</td>
       <td>Your device</td>
       <td>Immediately when you uninstall the app</td>
-      <td>Nothing (no server copy; also excluded from Android device backup)</td>
+      <td>Nothing (no server copy; also excluded from Android device backup and iCloud backup on iPhone)</td>
     </tr>
     <tr>
       <td>Google Drive backup files (JSON copies of settings and learning records)</td>
@@ -51,12 +51,12 @@
       <td>Voice spoken during Speak</td>
       <td>Not stored by QuadTalk (processed by the device's speech recognition service)</td>
       <td>—</td>
-      <td>Subject to the speech recognition provider's policy (usually Google)</td>
+      <td>Subject to the speech recognition provider's policy (usually Google on Android, Apple on iPhone)</td>
     </tr>
     <tr>
       <td>Advertising ID, IP address, device information, diagnostic data</td>
       <td>Google AdMob (Google LLC)</td>
-      <td>Reset or delete the advertising ID / opt out of personalization in device Settings &gt; Privacy &gt; Ads</td>
+      <td>Android: reset or delete the advertising ID / opt out of personalization in device Settings &gt; Privacy &gt; Ads<br>iPhone: turn off permission in Settings &gt; Privacy &amp; Security &gt; Tracking</td>
       <td>Subject to Google's privacy policy and retention periods</td>
     </tr>
   </table>

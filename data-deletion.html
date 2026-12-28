@@ -10,7 +10,7 @@
 <div class="page">
   <div class="nav"><a href="index.html">← QuadTalk</a><span class="langs"><b>한국어</b> · <a href="data-deletion-en.html">English</a> · <a href="data-deletion-ja.html">日本語</a> · <a href="data-deletion-zh.html">简体中文</a></span></div>
   <h1>QuadTalk 데이터 삭제 요청 안내</h1>
-  <p class="meta">앱 이름: QuadTalk(쿼드토크) · 패키지명: com.terrywi.quadtalk · 개발자: TerryWi · 시행일자 2026년 10월 18일</p>
+  <p class="meta">앱 이름: QuadTalk(쿼드토크) · 패키지명 · 번들 ID: com.terrywi.quadtalk · 개발자: TerryWi · 시행일자 2026년 12월 28일 (최초 시행 2026년 10월 18일)</p>
   <p class="note">이 문서가 원문입니다. 다른 언어판은 번역본이며, 내용이 다를 경우 이 한국어 원문이 우선합니다.</p>
 
   <p>QuadTalk(쿼드토크)는 한국어·영어·일본어·중국어를 함께 배우는 외국어 학습 앱입니다. 설정과 학습 기록은 원칙적으로 이용자의 기기 안에만 저장되며, 공급자는 이용자의 데이터를 보관하는 별도의 자체 서버를 운영하지 않습니다. 이용자는 아래 방법으로 자신의 데이터를 직접 삭제하거나 삭제를 요청할 수 있습니다.</p>
@@ -20,7 +20,7 @@
     <li><b>Drive 백업 전부 삭제</b> — 여권 &gt; 계정 · 백업 &gt; "계정 연결 해제 및 백업 삭제": 이용자 본인의 Google Drive 앱 전용 폴더(appDataFolder)에 저장된 백업 파일 전부가 Google Drive API를 통해 즉시 삭제되고, 앱에 준 Drive 권한이 취소되며, 계정 연결이 해제됩니다.</li>
     <li><b>Drive 백업 한 건 삭제</b> — 여권 &gt; 계정 · 백업 &gt; "Drive 에서 복원" &gt; 삭제: 고른 백업 파일만 즉시 삭제됩니다.</li>
     <li><b>로그아웃</b> — 여권 &gt; 계정 · 백업 &gt; "로그아웃": 기기에 저장된 계정 연결 정보가 즉시 삭제됩니다. Drive 백업은 남으므로 다시 연결해 복원할 수 있습니다.</li>
-    <li><b>앱 삭제</b>: 앱을 제거하면 기기에 저장된 모든 설정과 학습 기록이 함께 삭제됩니다.</li>
+    <li><b>앱 삭제</b>: 앱을 제거하면 기기에 저장된 모든 설정과 학습 기록이 함께 삭제됩니다. iPhone에서는 앱을 삭제하기 전에 로그아웃해야 Google 연결 정보가 바로 지워집니다. 로그아웃하지 않았다면 앱을 다시 설치해 처음 열 때 지워집니다.</li>
   </ul>
 
   <h2>2. 이메일로 삭제 요청</h2>
@@ -33,7 +33,7 @@
       <td>설정과 학습 기록(언어, 출생연도, 목표, 알림 설정, 진도, 별, 테스트 결과, 학습 달력, 복습 카드)</td>
       <td>이용자 기기</td>
       <td>앱 삭제 시 즉시</td>
-      <td>없음 (서버 미보관, Android 기기 백업에서도 제외)</td>
+      <td>없음 (서버 미보관, Android 기기 백업과 iPhone의 iCloud 백업에서도 제외)</td>
     </tr>
     <tr>
       <td>Google Drive 백업 파일(설정과 학습 기록의 JSON 사본)</td>
@@ -51,12 +51,12 @@
       <td>말하기 중 말한 음성</td>
       <td>QuadTalk는 저장하지 않음 (기기의 음성 인식 서비스가 처리)</td>
       <td>—</td>
-      <td>음성 인식 서비스 제공자(보통 Google)의 정책에 따름</td>
+      <td>음성 인식 서비스 제공자(Android는 보통 Google, iPhone은 Apple)의 정책에 따름</td>
     </tr>
     <tr>
       <td>광고 식별자·IP 주소·기기 정보·진단 데이터</td>
       <td>Google AdMob (Google LLC)</td>
-      <td>기기 설정 &gt; 개인정보 보호 &gt; 광고에서 광고 ID 재설정·삭제 / 맞춤설정 해제</td>
+      <td>Android: 기기 설정 &gt; 개인정보 보호 &gt; 광고에서 광고 ID 재설정·삭제 / 맞춤설정 해제<br>iPhone: 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 허용 해제</td>
       <td>Google의 개인정보처리방침 및 보관 기간에 따름</td>
     </tr>
   </table>
